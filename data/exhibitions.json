@@ -1,0 +1,580 @@
+{
+  "data": [
+    {
+      "id": "ex-001-jan-2025",
+      "location": "London, UK - ExCeL Centre",
+      "date": "2025-01-15",
+      "slug": "art-design-london-2025",
+      "title": "Art & Design London 2025",
+      "description": "The UK's premier contemporary art and design exhibition showcasing over 200 artists from around the world. Experience groundbreaking installations, interactive exhibits, and masterpieces from emerging and established artists.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1531243269054-5ebf6f34081e?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "45",
+      "exhibition_type": "Contemporary Art",
+      "web_sale_start": {
+        "date": "2024-12-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "Europe/London"
+      }
+    },
+    {
+      "id": "ex-002-jan-2025",
+      "location": "Tokyo, Japan - Tokyo International Forum",
+      "date": "2025-01-18",
+      "slug": "digital-art-tokyo-2025",
+      "title": "Digital Art Tokyo 2025",
+      "description": "Immerse yourself in the future of digital creativity. This cutting-edge exhibition features NFT art, AI-generated masterpieces, projection mapping, and interactive digital installations from Japan's most innovative artists.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "20:00",
+      "no_of_exhibition": "38",
+      "exhibition_type": "Digital & New Media",
+      "web_sale_start": {
+        "date": "2024-12-10 09:00:00",
+        "timezone_type": 3,
+        "timezone": "Asia/Tokyo"
+      }
+    },
+    {
+      "id": "ex-003-jan-2025",
+      "location": "Sydney, Australia - International Convention Centre",
+      "date": "2025-01-22",
+      "slug": "indigenous-art-sydney-2025",
+      "title": "Indigenous Art & Culture Sydney",
+      "description": "Celebrate the rich heritage of Aboriginal and Torres Strait Islander art. This powerful exhibition showcases traditional and contemporary works, telling stories that span thousands of years through painting, sculpture, and multimedia installations.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1577083165633-14ebcdb0f658?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1577083165633-14ebcdb0f658?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1577083165633-14ebcdb0f658?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1577083165633-14ebcdb0f658?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:30",
+      "first_exhibition": "10:30",
+      "last_exhibition": "17:30",
+      "no_of_exhibition": "32",
+      "exhibition_type": "Cultural & Indigenous Art",
+      "web_sale_start": {
+        "date": "2024-12-15 08:00:00",
+        "timezone_type": 3,
+        "timezone": "Australia/Sydney"
+      }
+    },
+    {
+      "id": "ex-002-feb-2025",
+      "location": "New York, USA - Javits Center",
+      "date": "2025-02-20",
+      "slug": "modern-architecture-expo-2025",
+      "title": "Modern Architecture Expo 2025",
+      "description": "Explore the future of architecture and urban design. This groundbreaking exhibition features scale models, virtual reality experiences, and presentations from world-renowned architects reshaping our cities.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "08:30",
+      "first_exhibition": "09:30",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "38",
+      "exhibition_type": "Architecture & Design",
+      "web_sale_start": {
+        "date": "2025-01-05 12:00:00",
+        "timezone_type": 3,
+        "timezone": "America/New_York"
+      }
+    },
+    {
+      "id": "ex-004-feb-2025",
+      "location": "New York, USA - Javits Center",
+      "date": "2025-02-05",
+      "slug": "modern-architecture-expo-2025",
+      "title": "Modern Architecture Expo 2025",
+      "description": "Explore the future of architecture and urban design.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1518640165-b542e43af302?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "08:30",
+      "first_exhibition": "09:30",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "38",
+      "exhibition_type": "Architecture & Design",
+      "web_sale_start": {
+        "date": "2025-01-05 12:00:00",
+        "timezone_type": 3,
+        "timezone": "America/New_York"
+      }
+    },
+    {
+      "id": "ex-006-feb-2025",
+      "location": "Dubai, UAE - Dubai World Trade Centre",
+      "date": "2025-02-12",
+      "slug": "luxury-design-dubai-2025",
+      "title": "Luxury Design & Interior Dubai",
+      "description": "The Middle East's most prestigious showcase of luxury interior design.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "21:00",
+      "no_of_exhibition": "42",
+      "exhibition_type": "Interior Design & Luxury",
+      "web_sale_start": {
+        "date": "2025-01-08 14:00:00",
+        "timezone_type": 3,
+        "timezone": "Asia/Dubai"
+      }
+    },
+    {
+      "id": "ex-003-mar-2025",
+      "location": "Paris, France - Grand Palais",
+      "date": "2025-03-10",
+      "slug": "impressionist-masters-paris-2025",
+      "title": "Impressionist Masters: Paris 2025",
+      "description": "A once-in-a-lifetime collection of Impressionist masterpieces from private collections worldwide. Featuring rare works by Monet, Renoir, Degas, and Pissarro, this exhibition celebrates the revolutionary art movement that changed the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "20:00",
+      "no_of_exhibition": "52",
+      "exhibition_type": "Classical Art",
+      "web_sale_start": {
+        "date": "2025-01-15 09:00:00",
+        "timezone_type": 3,
+        "timezone": "Europe/Paris"
+      }
+    },
+    {
+      "id": "ex-007-mar-2025",
+      "location": "Paris, France - Grand Palais",
+      "date": "2025-03-08",
+      "slug": "impressionist-masters-paris-2025",
+      "title": "Impressionist Masters: Paris 2025",
+      "description": "A once-in-a-lifetime collection of Impressionist masterpieces.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1578926288207-a90a5366759d?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "20:00",
+      "no_of_exhibition": "52",
+      "exhibition_type": "Classical Art",
+      "web_sale_start": {
+        "date": "2025-01-20 09:00:00",
+        "timezone_type": 3,
+        "timezone": "Europe/Paris"
+      }
+    },
+    {
+      "id": "ex-010-mar-2025",
+      "location": "Los Angeles, USA - LA Convention Center",
+      "date": "2025-03-14",
+      "slug": "street-art-la-2025",
+      "title": "Street Art Revolution Los Angeles",
+      "description": "Evolution of street art and urban culture.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "41",
+      "exhibition_type": "Street Art & Urban Culture",
+      "web_sale_start": {
+        "date": "2025-01-25 08:00:00",
+        "timezone_type": 3,
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "id": "ex-012-mar-2025",
+      "location": "Amsterdam, Netherlands - RAI Amsterdam",
+      "date": "2025-03-27",
+      "slug": "sustainability-art-amsterdam-2025",
+      "title": "Sustainable Art & Eco Design Amsterdam",
+      "description": "Art meets environmental consciousness.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:30",
+      "first_exhibition": "10:30",
+      "last_exhibition": "18:30",
+      "no_of_exhibition": "34",
+      "exhibition_type": "Sustainable Art & Design",
+      "web_sale_start": {
+        "date": "2025-02-05 11:00:00",
+        "timezone_type": 3,
+        "timezone": "Europe/Amsterdam"
+      }
+    },
+    {
+      "id": "ex-013-apr-2025",
+      "location": "Seoul, South Korea - COEX Convention Center",
+      "date": "2025-04-04",
+      "slug": "korean-modern-art-seoul-2025",
+      "title": "Korean Modern Art Expo 2025",
+      "description": "A curated exhibition showcasing the evolution of modern Korean art, blending traditional influences with contemporary expression through painting, sculpture, and mixed media.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "47",
+      "exhibition_type": "Modern Art",
+      "web_sale_start": {
+        "date": "2025-02-20 09:00:00",
+        "timezone_type": 3,
+        "timezone": "Asia/Seoul"
+      }
+    },
+    {
+      "id": "ex-014-apr-2025",
+      "location": "Toronto, Canada - Metro Toronto Convention Centre",
+      "date": "2025-04-10",
+      "slug": "photography-future-toronto-2025",
+      "title": "Future of Photography Toronto",
+      "description": "Explore the intersection of technology and photography, including AI-assisted imagery, advanced drone photography, and immersive digital galleries.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "20:00",
+      "no_of_exhibition": "36",
+      "exhibition_type": "Photography & Digital Media",
+      "web_sale_start": {
+        "date": "2025-02-25 09:00:00",
+        "timezone_type": 3,
+        "timezone": "America/Toronto"
+      }
+    },
+    {
+      "id": "ex-015-apr-2025",
+      "location": "Berlin, Germany - Messe Berlin",
+      "date": "2025-04-18",
+      "slug": "vr-art-berlin-2025",
+      "title": "VR & Immersive Art Berlin 2025",
+      "description": "A futuristic exhibition dedicated to virtual reality installations, interactive storytelling, and 360° immersive art experiences.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1526401485004-2aa7c04c24c3?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1526401485004-2aa7c04c24c3?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1526401485004-2aa7c04c24c3?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1526401485004-2aa7c04c24c3?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:30",
+      "first_exhibition": "10:30",
+      "last_exhibition": "18:30",
+      "no_of_exhibition": "29",
+      "exhibition_type": "VR & Immersive Art",
+      "web_sale_start": {
+        "date": "2025-03-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "Europe/Berlin"
+      }
+    },
+    {
+      "id": "ex-016-apr-2025",
+      "location": "São Paulo, Brazil - Expo Center Norte",
+      "date": "2025-04-25",
+      "slug": "latin-american-art-sp-2025",
+      "title": "Latin American Contemporary Art SP",
+      "description": "A diverse exhibition highlighting contemporary works from across Latin America, blending cultural narratives with bold modern expression.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "40",
+      "exhibition_type": "Contemporary Art",
+      "web_sale_start": {
+        "date": "2025-03-03 11:00:00",
+        "timezone_type": 3,
+        "timezone": "America/Sao_Paulo"
+      }
+    },
+    {
+      "id": "ex-017-may-2025",
+      "location": "Hong Kong - HKCEC",
+      "date": "2025-05-03",
+      "slug": "asian-art-fair-hk-2025",
+      "title": "Asian Art Fair Hong Kong",
+      "description": "Featuring fine art, ceramics, sculpture, and craftwork from Asian masters and emerging talents.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "54",
+      "exhibition_type": "Fine Art",
+      "web_sale_start": {
+        "date": "2025-03-20 09:00:00",
+        "timezone_type": 1,
+        "timezone": "Asia/Hong_Kong"
+      }
+    },
+    {
+      "id": "ex-018-may-2025",
+      "location": "Barcelona, Spain - Fira Barcelona",
+      "date": "2025-05-14",
+      "slug": "interactive-design-barcelona-2025",
+      "title": "Interactive Design & Motion Barcelona",
+      "description": "A festival showcasing motion graphics, interactive installations, and digital storytelling innovations.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "10:00",
+      "first_exhibition": "11:00",
+      "last_exhibition": "21:00",
+      "no_of_exhibition": "33",
+      "exhibition_type": "Digital & Motion Design",
+      "web_sale_start": {
+        "date": "2025-03-22 08:00:00",
+        "timezone_type": 2,
+        "timezone": "Europe/Madrid"
+      }
+    },
+    {
+      "id": "ex-019-may-2025",
+      "location": "Cape Town, South Africa - CTICC",
+      "date": "2025-05-27",
+      "slug": "african-sculpture-ct-2025",
+      "title": "African Sculpture & Heritage Expo",
+      "description": "A major showcase of sculptural art from across Africa exploring ancestral storytelling and contemporary interpretations.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1498079022511-d15614cb1c02?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1498079022511-d15614cb1c02?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1498079022511-d15614cb1c02?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1498079022511-d15614cb1c02?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:30",
+      "first_exhibition": "10:30",
+      "last_exhibition": "19:00",
+      "no_of_exhibition": "25",
+      "exhibition_type": "Sculpture & Cultural Art",
+      "web_sale_start": {
+        "date": "2025-03-30 10:00:00",
+        "timezone_type": 3,
+        "timezone": "Africa/Johannesburg"
+      }
+    },
+    {
+      "id": "ex-100-jun-2025",
+      "location": "Global Art Hall",
+      "date": "2025-06-10",
+      "slug": "international-art-jun-2025",
+      "title": "International Art Expo JUN 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-101-jul-2025",
+      "location": "Global Art Hall",
+      "date": "2025-07-12",
+      "slug": "international-art-jul-2025",
+      "title": "International Art Expo JUL 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-102-aug-2025",
+      "location": "Global Art Hall",
+      "date": "2025-08-18",
+      "slug": "international-art-aug-2025",
+      "title": "International Art Expo AUG 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-103-sep-2025",
+      "location": "Global Art Hall",
+      "date": "2025-09-20",
+      "slug": "international-art-sep-2025",
+      "title": "International Art Expo SEP 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-104-oct-2025",
+      "location": "Global Art Hall",
+      "date": "2025-10-15",
+      "slug": "international-art-oct-2025",
+      "title": "International Art Expo OCT 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-105-nov-2025",
+      "location": "Global Art Hall",
+      "date": "2025-11-22",
+      "slug": "international-art-nov-2025",
+      "title": "International Art Expo NOV 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    },
+    {
+      "id": "ex-106-dec-2025",
+      "location": "Global Art Hall",
+      "date": "2025-12-05",
+      "slug": "international-art-dec-2025",
+      "title": "International Art Expo DEC 2025",
+      "description": "A curated international exhibition featuring multidisciplinary artists from around the world.",
+      "images": {
+        "mobile": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=400&h=600&fit=crop",
+        "tablet_port": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=768&h=1024&fit=crop",
+        "tablet_land": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1024&h=768&fit=crop",
+        "desktop": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=1920&h=1080&fit=crop"
+      },
+      "gates_open": "09:00",
+      "first_exhibition": "10:00",
+      "last_exhibition": "18:00",
+      "no_of_exhibition": "28",
+      "exhibition_type": "International Art",
+      "web_sale_start": {
+        "date": "2025-04-01 10:00:00",
+        "timezone_type": 3,
+        "timezone": "UTC"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+.sectionCard {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid #334155;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.endpoint {
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.authButton {
+  width: 100%;
+  background-color: #9333ea;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.authButton:hover {
+  background-color: #7e22ce;
+}
+
+.authButton:disabled,
+.authButtonDisabled {
+  background-color: #581c87;
+  cursor: not-allowed;
+}
+
+.tokenContainer {
+  margin-top: 1rem;
+}
+
+.tokenHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.tokenLabel {
+  font-size: 0.875rem;
+  color: #cbd5e1;
+}
+
+.copyButton {
+  background: none;
+  border: none;
+  color: #c084fc;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.copyButton:hover {
+  color: #d8b4fe;
+}
+
+.copyIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.tokenDisplay {
+  background-color: #0f172a;
+  border-radius: 0.25rem;
+  padding: 0.75rem;
+  word-break: break-all;
+  font-size: 0.75rem;
+  font-family: monospace;
+  max-height: 8rem;
+  overflow-y: auto;
+}
+
+.tokenSuccess {
+  color: #4ade80;
+}
+
+.tokenError {
+  color: #f87171;
+}
+
+.tokenInfo {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.expiryInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #4ade80;
+  font-size: 0.875rem;
+}
+
+.checkIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.createdInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.875rem;
+}

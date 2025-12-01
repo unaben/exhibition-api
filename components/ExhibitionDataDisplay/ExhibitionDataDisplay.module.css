@@ -1,0 +1,79 @@
+.exhibitionCard {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+  margin-bottom: 0.75rem;
+}
+
+.exhibitionSummary {
+  cursor: pointer;
+  padding: 1rem;
+  transition: background-color 0.2s;
+  list-style: none;
+}
+
+.exhibitionSummary::-webkit-details-marker {
+  display: none;
+}
+
+.exhibitionSummary:hover {
+  background: rgba(51, 65, 85, 0.5);
+}
+
+.exhibitionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exhibitionInfo {
+  flex: 1;
+}
+
+.exhibitionTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.exhibitionMeta {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  margin: 0.25rem 0 0 0;
+}
+
+.exhibitionNumber {
+  color: #c084fc;
+  font-size: 0.875rem;
+  margin-left: 1rem;
+}
+
+.exhibitionContent {
+  padding: 1rem;
+  padding-top: 0;
+  border-top: 1px solid #334155;
+  margin-top: 0.5rem;
+}
+
+.exhibitionJson {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  font-family: "Courier New", Courier, monospace;
+  overflow-x: auto;
+  background-color: #0f172a;
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.rawData {
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  font-family: "Courier New", Courier, monospace;
+  overflow-x: auto;
+  margin: 0;
+  white-space: pre-wrap;
+}

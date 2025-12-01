@@ -1,0 +1,60 @@
+.sectionCard {
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid #334155;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.endpoint {
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.getDataButton {
+  width: 100%;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.getDataButton:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.getDataButton:disabled,
+.getDataButtonDisabled {
+  background-color: #334155;
+  cursor: not-allowed;
+}
+
+.warningMessage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: #fbbf24;
+  font-size: 0.875rem;
+}
+
+.warningIcon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
